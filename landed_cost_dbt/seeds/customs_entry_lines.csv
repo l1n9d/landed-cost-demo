@@ -1,0 +1,5 @@
+entry_number,shipment_id,hts_code,entered_value_usd,base_duty_rate,additional_tariff_rate,duty_paid_usd,customs_fees_usd
+ENT-1001,SHP-01,3924.90.56,108800.0,0.034,0.3,36339.2,512.88
+ENT-1002,SHP-02,4015.19.50,13200.0,0.03,0.3,4356.0,62.22
+ENT-1003,SHP-02,8510.20.00,36250.0,0.04,0.3,12325.0,170.88
+ENT-1004,SHP-03,3402.90.50,39600.0,0.04,0.3,13464.0,186.67

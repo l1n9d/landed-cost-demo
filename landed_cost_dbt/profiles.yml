@@ -1,0 +1,8 @@
+landed_cost:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # The database file sits at the project root so the Streamlit app can read it.
+      path: "{{ env_var('LC_DB_PATH', '../landed_cost.duckdb') }}"
+      threads: 4

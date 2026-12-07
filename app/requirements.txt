@@ -1,0 +1,4 @@
+# Used by Streamlit Community Cloud, which only needs to read the built database.
+duckdb>=1.5
+pandas>=2.0
+streamlit>=1.40

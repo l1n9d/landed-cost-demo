@@ -1,0 +1,8 @@
+sku,product_name,category,hts_code,base_duty_rate,unit_weight_kg,unit_volume_cbm,supplier_id,std_landed_unit_cost
+PHR-CLS,"Pet hair remover, classic",Hair removal,3924.90.56,0.034,0.12,0.0009,SUP-01,2.39
+PHR-PRO,"Pet hair remover, pro",Hair removal,3924.90.56,0.034,0.16,0.0012,SUP-01,3.11
+PHR-XTR,"Pet hair remover, extra-wide",Hair removal,3924.90.56,0.034,0.28,0.0021,SUP-01,4.27
+PHR-MIN2,"Mini hair remover, 2-pack",Hair removal,3924.90.56,0.034,0.1,0.0007,SUP-01,2.07
+GLV-PR,"Grooming glove, pair",Grooming,4015.19.50,0.03,0.15,0.001,SUP-02,1.42
+KIT-7,7-in-1 grooming kit,Grooming,8510.20.00,0.04,1.4,0.018,SUP-02,18.85
+TAB-30,"Washer cleaning tablets, 30 ct",Consumables,3402.90.50,0.04,0.45,0.0011,SUP-03,2.86

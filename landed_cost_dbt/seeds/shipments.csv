@@ -1,0 +1,4 @@
+shipment_id,po_number,container_type,ship_date,arrival_date,freight_vendor,customs_broker,broker_fee_usd,insurance_usd
+SHP-01,PO-24101,40HC,2026-10-02,2026-10-24,Ocean Carrier X,Broker Y,450.0,310.0
+SHP-02,PO-24102,40HC,2026-10-09,2026-10-31,Ocean Carrier X,Broker Y,425.0,420.0
+SHP-03,PO-24103,LCL,2026-10-16,2026-11-06,Ocean Carrier Z,Broker Y,380.0,140.0

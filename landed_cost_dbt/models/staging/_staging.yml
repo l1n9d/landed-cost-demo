@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: stg_products
+    description: Product master with tariff classification and physical attributes.
+    columns:
+      - name: sku
+        tests: [unique, not_null]
+  - name: stg_shipments
+    columns:
+      - name: shipment_id
+        tests: [unique, not_null]
+  - name: stg_shipment_lines
+    columns:
+      - name: sku
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: sku
+  - name: stg_freight_charges
+    columns:
+      - name: is_capitalizable
+        tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+                quote: false
+  - name: stg_customs_entry_lines
+    columns:
+      - name: entry_number
+        tests: [unique, not_null]
+  - name: stg_channel_sales
+    columns:
+      - name: channel
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['DTC', 'Walmart', 'Target', 'UK']

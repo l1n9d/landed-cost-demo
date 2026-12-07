@@ -1,0 +1,4 @@
+supplier_id,supplier_name,city,incoterm
+SUP-01,Supplier A,Ningbo,FOB Ningbo
+SUP-02,Supplier B,Shenzhen,FOB Shenzhen
+SUP-03,Supplier C,Guangzhou,FOB Guangzhou

@@ -1,0 +1,32 @@
+name: landed_cost
+version: "1.0.0"
+config-version: 2
+profile: landed_cost
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  # Basis for allocating capitalizable freight: volume | weight | value
+  freight_basis: volume
+
+seeds:
+  landed_cost:
+    products:
+      +column_types:
+        hts_code: varchar
+    customs_entry_lines:
+      +column_types:
+        hts_code: varchar
+
+models:
+  landed_cost:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

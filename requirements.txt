@@ -1,0 +1,5 @@
+dbt-core>=1.10
+dbt-duckdb>=1.8
+duckdb>=1.0
+pandas>=2.0
+streamlit>=1.40

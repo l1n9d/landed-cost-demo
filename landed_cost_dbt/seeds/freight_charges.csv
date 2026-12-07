@@ -1,0 +1,11 @@
+shipment_id,charge_type,amount_usd,capitalize,note
+SHP-01,Ocean freight,6400.0,Y,
+SHP-01,Drayage,950.0,Y,
+SHP-01,Fuel surcharge,450.0,Y,
+SHP-02,Ocean freight,6100.0,Y,
+SHP-02,Drayage,900.0,Y,
+SHP-02,Fuel surcharge,400.0,Y,
+SHP-03,Ocean freight,3100.0,Y,
+SHP-03,Drayage,650.0,Y,
+SHP-03,Fuel surcharge,150.0,Y,
+SHP-03,Detention,275.0,N,"Late container pickup; abnormal cost, expensed"

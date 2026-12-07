@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.duckdb.wal
+landed_cost_dbt/target/
+landed_cost_dbt/dbt_packages/
+landed_cost_dbt/logs/
+logs/

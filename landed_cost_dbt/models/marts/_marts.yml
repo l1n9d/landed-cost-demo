@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: fct_landed_cost_lines
+    description: Landed cost per shipment line, including receipts and variance against standard.
+    columns:
+      - name: line_key
+        tests: [unique, not_null]
+      - name: landed_unit_cost
+        tests: [not_null]
+  - name: mart_landed_cost_by_sku
+    description: Weighted-average landed unit cost per SKU with component breakdown.
+    columns:
+      - name: sku
+        tests: [unique, not_null]
+  - name: mart_allocation_controls
+    description: Ties every allocated cost back to its source invoice or customs entry.
+    columns:
+      - name: status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['OK']
+  - name: mart_receipt_exceptions
+    description: Shipped versus received units, valued at landed cost.
+  - name: mart_channel_margin
+    description: Gross and contribution margin by SKU and channel.
+  - name: mart_journal_entries
+    description: Proposed journal entry per shipment.
