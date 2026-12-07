@@ -73,7 +73,7 @@ cd ..
 streamlit run app/streamlit_app.py
 ```
 
-Live demo: add your Streamlit Community Cloud link here.
+Live demo: https://landed-cost-demo.streamlit.app
 
 Or run everything at once with `./run_all.sh`.
 
